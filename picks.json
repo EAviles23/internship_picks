@@ -1,50 +1,50 @@
 {
-  "generated_at": "2026-12-23T01:43:36+00:00",
+  "generated_at": "2026-12-23T01:57:13+00:00",
   "picks": [
     {
-      "company": "Collaborative Robotics",
-      "company_blurb": "Collaborative Robotics is a robotics startup building robots that work around people.",
-      "role_title": "Software Engineer Intern - Rising Senior Undergraduate - Agentic Robotics",
-      "role_summary": "Intern on the software team building AI-powered agents and tools that work with the company's robotics stack.",
-      "fit_score": 83,
-      "url": "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application?embed=true",
-      "posted_date": "2026-12-16"
+      "company": "Zoox",
+      "company_blurb": "Zoox is developing a ground-up, fully autonomous vehicle fleet and the ecosystem to bring it to market.",
+      "role_title": "Software Engineer Intern - Software Systems",
+      "role_summary": "Intern on a Software Systems team, building tools such as profilers, network schedulers, automated checkers or simulation components.",
+      "fit_score": 92,
+      "url": "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20/apply",
+      "posted_date": "2026-11-23"
     },
     {
-      "company": "TerraPower",
-      "company_blurb": "TerraPower is a nuclear technology company developing advanced reactors and medical isotopes.",
-      "role_title": "AI Developer Intern",
-      "role_summary": "Intern building AI agents and retrieval tools that help teams find information and cut manual work.",
-      "fit_score": 83,
-      "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009",
-      "posted_date": "2026-12-17"
+      "company": "Moloco",
+      "company_blurb": "Moloco is an AI-native performance advertising company powering ads and retail media platforms with its own machine learning system.",
+      "role_title": "Machine Learning Engineer Intern",
+      "role_summary": "Machine learning intern experimenting on models, building data pipelines and ML productivity tools for large-scale ad systems.",
+      "fit_score": 87,
+      "url": "https://job-boards.greenhouse.io/moloco/jobs/8220103003",
+      "posted_date": "2026-12-02"
     },
     {
-      "company": "Anduril",
-      "company_blurb": "Anduril is a defense technology company whose systems run on its Lattice OS platform.",
-      "role_title": "Software Engineer Intern - Connected Warfare",
-      "role_summary": "Software engineering intern supporting and improving deployed mission software, including testing, debugging and monitoring.",
-      "fit_score": 83,
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007",
-      "posted_date": "2026-12-17"
+      "company": "Shield AI",
+      "company_blurb": "Shield AI is a defense technology company building autonomy software, aircraft and simulation technologies.",
+      "role_title": "Software Engineer Intern Co-op",
+      "role_summary": "Software intern shipping a feature in applications, embedded flight software, machine learning or systems platforms over 10 to 12 weeks.",
+      "fit_score": 87,
+      "url": "https://jobs.ashbyhq.com/shield/a28e047a-ee12-452c-883b-ecd995d1b6b2/application?embed=true",
+      "posted_date": "2026-11-23"
     },
     {
-      "company": "Goaly",
-      "company_blurb": "Goaly is a stealth AI startup working to lower the cost of building proprietary AI models.",
-      "role_title": "Applied AI Engineer Intern",
-      "role_summary": "Applied AI engineering intern owning problems end to end with the founding team.",
-      "fit_score": 83,
-      "url": "https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db/application?embed=true",
-      "posted_date": "2026-12-09"
+      "company": "Muon Space",
+      "company_blurb": "Muon Space designs, builds and operates low Earth orbit satellite constellations that deliver mission data.",
+      "role_title": "Software Engineer Intern - Information Systems",
+      "role_summary": "Full-stack intern building internal web applications, integrations and automations with React, TypeScript, Node.js and PostgreSQL.",
+      "fit_score": 86,
+      "url": "https://job-boards.greenhouse.io/muonspace/jobs/5293973007",
+      "posted_date": "2026-11-23"
     },
     {
-      "company": "Forward Networks",
-      "company_blurb": "Forward Networks builds a network digital twin that helps teams run and secure their networks.",
-      "role_title": "Software Engineer Intern - Java - Apps Team",
-      "role_summary": "Java intern on the Apps server team developing backend services, REST APIs and product features.",
-      "fit_score": 81,
-      "url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003",
-      "posted_date": "2026-12-10"
+      "company": "OpenSesame",
+      "company_blurb": "OpenSesame is a remote-first B2B software company providing AI-powered workforce learning software and content.",
+      "role_title": "Software Engineer Intern",
+      "role_summary": "Remote software engineering intern contributing to production code, infrastructure and AI-powered automation alongside engineers.",
+      "fit_score": 84,
+      "url": "https://boards.greenhouse.io/opensesame/jobs/8418272",
+      "posted_date": "2026-11-26"
     }
   ]
 }
