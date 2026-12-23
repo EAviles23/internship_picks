@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-23T01:43:36+00:00",
+  "picks": [
+    {
+      "company": "Collaborative Robotics",
+      "company_blurb": "Collaborative Robotics is a robotics startup building robots that work around people.",
+      "role_title": "Software Engineer Intern - Rising Senior Undergraduate - Agentic Robotics",
+      "role_summary": "Intern on the software team building AI-powered agents and tools that work with the company's robotics stack.",
+      "fit_score": 83,
+      "url": "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application?embed=true",
+      "posted_date": "2026-12-16"
+    },
+    {
+      "company": "TerraPower",
+      "company_blurb": "TerraPower is a nuclear technology company developing advanced reactors and medical isotopes.",
+      "role_title": "AI Developer Intern",
+      "role_summary": "Intern building AI agents and retrieval tools that help teams find information and cut manual work.",
+      "fit_score": 83,
+      "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009",
+      "posted_date": "2026-12-17"
+    },
+    {
+      "company": "Anduril",
+      "company_blurb": "Anduril is a defense technology company whose systems run on its Lattice OS platform.",
+      "role_title": "Software Engineer Intern - Connected Warfare",
+      "role_summary": "Software engineering intern supporting and improving deployed mission software, including testing, debugging and monitoring.",
+      "fit_score": 83,
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007",
+      "posted_date": "2026-12-17"
+    },
+    {
+      "company": "Goaly",
+      "company_blurb": "Goaly is a stealth AI startup working to lower the cost of building proprietary AI models.",
+      "role_title": "Applied AI Engineer Intern",
+      "role_summary": "Applied AI engineering intern owning problems end to end with the founding team.",
+      "fit_score": 83,
+      "url": "https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db/application?embed=true",
+      "posted_date": "2026-12-09"
+    },
+    {
+      "company": "Forward Networks",
+      "company_blurb": "Forward Networks builds a network digital twin that helps teams run and secure their networks.",
+      "role_title": "Software Engineer Intern - Java - Apps Team",
+      "role_summary": "Java intern on the Apps server team developing backend services, REST APIs and product features.",
+      "fit_score": 81,
+      "url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003",
+      "posted_date": "2026-12-10"
+    }
+  ]
+}
