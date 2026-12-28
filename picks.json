@@ -1,50 +1,50 @@
 {
-  "generated_at": "2026-12-23T01:57:13+00:00",
+  "generated_at": "2026-12-28T14:06:40+00:00",
   "picks": [
     {
       "company": "Zoox",
-      "company_blurb": "Zoox is developing a ground-up, fully autonomous vehicle fleet and the ecosystem to bring it to market.",
-      "role_title": "Software Engineer Intern - Software Systems",
-      "role_summary": "Intern on a Software Systems team, building tools such as profilers, network schedulers, automated checkers or simulation components.",
-      "fit_score": 92,
-      "url": "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20/apply",
-      "posted_date": "2026-11-23"
+      "company_blurb": "Zoox develops autonomous vehicles and the software that runs and supports its fleet.",
+      "role_title": "Software Engineer Intern - Software Platforms & Product",
+      "role_summary": "Intern building services, tools, apps or embedded software for the autonomous fleet, with work on testing automation, diagnostics and reliability.",
+      "fit_score": 88,
+      "url": "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520/apply",
+      "posted_date": "2026-11-28"
     },
     {
-      "company": "Moloco",
-      "company_blurb": "Moloco is an AI-native performance advertising company powering ads and retail media platforms with its own machine learning system.",
-      "role_title": "Machine Learning Engineer Intern",
-      "role_summary": "Machine learning intern experimenting on models, building data pipelines and ML productivity tools for large-scale ad systems.",
-      "fit_score": 87,
-      "url": "https://job-boards.greenhouse.io/moloco/jobs/8220103003",
-      "posted_date": "2026-12-02"
-    },
-    {
-      "company": "Shield AI",
-      "company_blurb": "Shield AI is a defense technology company building autonomy software, aircraft and simulation technologies.",
-      "role_title": "Software Engineer Intern Co-op",
-      "role_summary": "Software intern shipping a feature in applications, embedded flight software, machine learning or systems platforms over 10 to 12 weeks.",
-      "fit_score": 87,
-      "url": "https://jobs.ashbyhq.com/shield/a28e047a-ee12-452c-883b-ecd995d1b6b2/application?embed=true",
-      "posted_date": "2026-11-23"
-    },
-    {
-      "company": "Muon Space",
-      "company_blurb": "Muon Space designs, builds and operates low Earth orbit satellite constellations that deliver mission data.",
-      "role_title": "Software Engineer Intern - Information Systems",
-      "role_summary": "Full-stack intern building internal web applications, integrations and automations with React, TypeScript, Node.js and PostgreSQL.",
+      "company": "Nexus Cognitive Technologies",
+      "company_blurb": "Nexus Cognitive builds NexusOne, a converged data platform for AI built on open-source tools.",
+      "role_title": "Data Engineer Intern",
+      "role_summary": "Intern building and testing data pipelines, product features and agentic data workflows that run in enterprise production environments.",
       "fit_score": 86,
-      "url": "https://job-boards.greenhouse.io/muonspace/jobs/5293973007",
-      "posted_date": "2026-11-23"
+      "url": "https://jobs.ashbyhq.com/nexus-cognitive/22c64819-67fc-48d0-b206-5b41d370f6a5/application?embed=true",
+      "posted_date": "2026-11-28"
     },
     {
-      "company": "OpenSesame",
-      "company_blurb": "OpenSesame is a remote-first B2B software company providing AI-powered workforce learning software and content.",
+      "company": "Anduril",
+      "company_blurb": "Anduril is a defense technology company building AI-powered autonomous systems.",
+      "role_title": "Machine Learning Engineer Intern",
+      "role_summary": "Intern applying machine learning to CAD models, engineering drawings and production records, owning a prototype from problem statement to demonstration.",
+      "fit_score": 86,
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5274037007",
+      "posted_date": "2026-11-28"
+    },
+    {
+      "company": "Tinder",
+      "company_blurb": "Tinder, part of Match Group, is a dating app used in more than 190 countries.",
+      "role_title": "Machine Learning Engineer Intern",
+      "role_summary": "Intern working with senior engineers to build and deploy machine learning solutions in areas such as recommendations, trust and safety, or growth.",
+      "fit_score": 81,
+      "url": "https://jobs.lever.co/matchgroup/860a839a-5be3-44dc-916f-eb2e71d67d72/apply",
+      "posted_date": "2026-11-28"
+    },
+    {
+      "company": "ENFOS",
+      "company_blurb": "ENFOS makes enterprise SaaS for managing and accounting for environmental obligations.",
       "role_title": "Software Engineer Intern",
-      "role_summary": "Remote software engineering intern contributing to production code, infrastructure and AI-powered automation alongside engineers.",
-      "fit_score": 84,
-      "url": "https://boards.greenhouse.io/opensesame/jobs/8418272",
-      "posted_date": "2026-11-26"
+      "role_summary": "Intern shipping production features across React frontends, Java and Spring Boot services, data processing and AI-assisted workflows.",
+      "fit_score": 80,
+      "url": "https://job-boards.greenhouse.io/enfos/jobs/4547269009",
+      "posted_date": "2026-12-11"
     }
   ]
 }
